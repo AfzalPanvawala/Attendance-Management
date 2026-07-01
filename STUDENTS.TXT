@@ -1,0 +1,5 @@
+RollNo	Name		Division
+-----------------------------------
+12	afzal     	b
+24	aman      	b
+27	majid     	b
